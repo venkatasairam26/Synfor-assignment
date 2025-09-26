@@ -1,0 +1,93 @@
+.slider{
+    padding: 2rem 5rem;
+    display: flex;
+    align-items: stretch;
+}
+
+.slider .text-sec{
+    width: 50%;
+    padding: 3rem 2rem;
+    background-color: #e7fafe;
+}
+.text-sec h3{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem 1rem 1rem 3rem;
+    background-color: #fff;
+    width: max-content;
+    border-radius: 50px;
+    position: relative;
+}
+.text-sec h3::after{
+    position: absolute;
+    content: "";
+    width: 25px;
+    height: 25px;
+    background-image: url(../../../public/after-img.png);
+    background-size: contain;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    left: 20px;
+}
+.text-sec h2{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+.text-sec p{
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: #555;
+}
+
+
+
+.time-ingredients{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.time-ingredients p{
+    width: max-content;
+}
+
+.img-sec{
+    width: 50%;
+}
+.img-sec img{
+    max-width: 550px;
+    width: 100%;
+    object-fit: contain;
+   
+}
+.profile{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+}
+.profile-cont{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.profile-cont p{
+    margin: 0;
+}
+.profile-cont .name{
+    margin-bottom: 1rem;
+    color: #000;
+    font-weight: 600;
+}
+.recipe-btn{
+    background-color: #000;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+
